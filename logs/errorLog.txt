@@ -1,0 +1,15 @@
+
+20251227	18:12:03	f83ae882-6beb-45aa-8afb-709b6bad951a	StrictPopulateError:Cannot populate path `prerequisites,course` because it is not in your schema. Set the `strictPopulate` option to false to override.
+20260123	19:01:55	4a4ae043-0041-49c5-aa7b-a446b5770224	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Course"
+20260123	20:01:12	873b3b97-e5fe-49e2-b175-dba7ab880dce	MongoServerError:E11000 duplicate key error collection: courseMaster.courses index: courseTitle_1 dup key: { courseTitle: "HTML" }
+20260123	20:01:58	1f49e730-66b1-4695-8998-c6c1cf4dbe3e	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Course"
+20260123	20:01:41	16675b0a-d803-447c-a0d5-3a3c959db667	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Course"
+20260123	20:01:54	39e0049e-3738-4edc-90dd-5726ce82eb2f	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Course"
+20260123	20:01:05	c48c4e79-0986-4385-bef3-2a0eb321ce0c	ValidationError:Student validation failed: course: Cast to ObjectId failed for value "HTML5" (type string) at path "course" because of "BSONError"
+20260123	20:01:23	52366eba-a307-4fa6-adc4-fd4c7ab59104	ValidationError:Student validation failed: course: Cast to ObjectId failed for value "HTML5" (type string) at path "course" because of "BSONError"
+20260129	19:01:05	3729da46-3a4b-419f-8b2d-4801449c1210	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Student"
+20260129	19:01:28	529b4861-7e00-4e05-a541-3d4215088eba	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Student"
+20260129	19:01:51	f9af95b0-f671-4593-a073-73c5e0a5ae54	CastError:Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Student"
+20260130	21:01:34	3f75ad39-541d-4816-ac65-8d782391652c	MongoServerError:E11000 duplicate key error collection: courseMaster.courses index: courseTitle_1 dup key: { courseTitle: "HTML" }
+20260130	21:01:08	0b62c2dc-5c06-4fa2-be26-4d06461b4253	MongoServerError:E11000 duplicate key error collection: courseMaster.courses index: courseTitle_1 dup key: { courseTitle: "HTML" }
+20260130	21:01:13	5fa81ece-9f8e-4b51-81b7-79753476ce7d	MongoServerError:E11000 duplicate key error collection: courseMaster.courses index: courseTitle_1 dup key: { courseTitle: "HTML" }

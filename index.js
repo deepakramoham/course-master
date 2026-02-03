@@ -8,6 +8,7 @@ const { logger } = require("./middleware/logEvents.js");
 const { errorHandler } = require("./middleware/errorHanlder.js");
 const corsOptions = require("./config/corsOptions.js");
 const credentials = require("./middleware/credentials.js");
+const verifyJWT = require("./middleware/verifyJMT.js");
 
 const PORT = process.env.PORT;
 
@@ -24,7 +25,12 @@ app.get("/", (req, res) => {
   res.send("API is running...");
 });
 
-app.use("/student", require("./routes/api/student.js"));
+app.use("/login", require("./routes/auth.js"));
+app.use("/register", require("./routes/register.js"));
+ app.use(verifyJWT);
+
+app.use("/students", require("./routes/api/student.js"));
+app.use("/courses", require("./routes/api/course.js"));
 
 app.use(errorHandler);
 

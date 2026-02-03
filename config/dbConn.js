@@ -11,7 +11,7 @@ const connectDB = async () => {
 
 const connectDBLocal = async () => {
   try {
-    await mongoose.connect("mongodb://127.0.0.1:27017/findMyTutor");
+    await mongoose.connect("mongodb://127.0.0.1:27017/courseMaster");
   } catch (err) {
     console.error("Error connectino to MongoDB:", err);
     process.exit(1);
