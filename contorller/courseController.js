@@ -28,6 +28,11 @@ const addCourse = async (req, res, next) => {
     return res.status(400).json({ message: "Course Title is required" });
   }
 
+  const duplicate = await Course.findOne({
+    courseTitle: req?.body?.courseTitle,
+  }).exec();
+  if (duplicate) return res.status(409).json({message:"Course already exists"});
+
   const { courseTitle, paidCourse, prerequisites } = req.body;
   try {
     const course = await Course.create({
